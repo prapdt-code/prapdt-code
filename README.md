@@ -14,7 +14,6 @@ Computer Science & Engineering student focused on building strong fundamentals a
 
 ## Currently Learning
 
-- Python
 - Java (for DSA)
 - Web Development (HTML, CSS, javascript)
 - MS.Excel/Google Sheets
