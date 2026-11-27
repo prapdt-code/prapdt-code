@@ -25,6 +25,7 @@ Computer Science & Engineering student focused on building strong fundamentals a
 - Writing clean and simple code
 - DSA problem solving
 - SQL
+- Frontend Development
 
 ---
 
